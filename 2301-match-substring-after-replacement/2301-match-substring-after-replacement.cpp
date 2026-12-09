@@ -17,8 +17,10 @@ public:
             for(int j=0;j<sub.size();j++)
             {
                 char c1=s[i+j],c2=sub[j];
-                auto& st=mp[c2];
-                if(!(c1==c2 || st.find(c1)!=st.end()))
+                if(c1==c2)
+                    continue;
+                if(mp.find(c2)==mp.end() ||
+                   mp[c2].find(c1)==mp[c2].end())
                 {
                     good=0;
                     break;
