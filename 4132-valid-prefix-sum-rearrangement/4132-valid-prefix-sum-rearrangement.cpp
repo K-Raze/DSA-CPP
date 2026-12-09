@@ -7,6 +7,8 @@ public:
         // no case
         {
             ll sum=accumulate(arr.begin(),arr.end(),0LL);
+            if(sum<k)
+                return arr;
             if(sum>=k)
             {
                 if(sum==k)
