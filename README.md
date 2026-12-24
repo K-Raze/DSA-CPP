@@ -647,6 +647,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/K-Raze/DSA-CPP/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/K-Raze/DSA-CPP/tree/master/0343-integer-break) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/K-Raze/DSA-CPP/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/K-Raze/DSA-CPP/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -1205,6 +1206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/K-Raze/DSA-CPP/tree/master/0319-bulb-switcher) |
 | [0810-chalkboard-xor-game](https://github.com/K-Raze/DSA-CPP/tree/master/0810-chalkboard-xor-game) |
 ## Impartial Game
 |  |
