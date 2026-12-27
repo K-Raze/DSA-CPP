@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/K-Raze/DSA-CPP/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/K-Raze/DSA-CPP/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1499-max-value-of-equation](https://github.com/K-Raze/DSA-CPP/tree/master/1499-max-value-of-equation) |
+| [1521-find-a-value-of-a-mysterious-function-closest-to-target](https://github.com/K-Raze/DSA-CPP/tree/master/1521-find-a-value-of-a-mysterious-function-closest-to-target) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/K-Raze/DSA-CPP/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/K-Raze/DSA-CPP/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/K-Raze/DSA-CPP/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -313,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0327-count-of-range-sum](https://github.com/K-Raze/DSA-CPP/tree/master/0327-count-of-range-sum) |
+| [1521-find-a-value-of-a-mysterious-function-closest-to-target](https://github.com/K-Raze/DSA-CPP/tree/master/1521-find-a-value-of-a-mysterious-function-closest-to-target) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/K-Raze/DSA-CPP/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/K-Raze/DSA-CPP/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/K-Raze/DSA-CPP/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
@@ -517,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1146-snapshot-array](https://github.com/K-Raze/DSA-CPP/tree/master/1146-snapshot-array) |
 | [1201-ugly-number-iii](https://github.com/K-Raze/DSA-CPP/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/K-Raze/DSA-CPP/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1521-find-a-value-of-a-mysterious-function-closest-to-target](https://github.com/K-Raze/DSA-CPP/tree/master/1521-find-a-value-of-a-mysterious-function-closest-to-target) |
 | [1782-count-pairs-of-nodes](https://github.com/K-Raze/DSA-CPP/tree/master/1782-count-pairs-of-nodes) |
 | [1862-sum-of-floored-pairs](https://github.com/K-Raze/DSA-CPP/tree/master/1862-sum-of-floored-pairs) |
 | [1889-minimum-space-wasted-from-packaging](https://github.com/K-Raze/DSA-CPP/tree/master/1889-minimum-space-wasted-from-packaging) |
@@ -614,6 +617,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1125-smallest-sufficient-team](https://github.com/K-Raze/DSA-CPP/tree/master/1125-smallest-sufficient-team) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/K-Raze/DSA-CPP/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/K-Raze/DSA-CPP/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
+| [1521-find-a-value-of-a-mysterious-function-closest-to-target](https://github.com/K-Raze/DSA-CPP/tree/master/1521-find-a-value-of-a-mysterious-function-closest-to-target) |
 | [1655-distribute-repeating-integers](https://github.com/K-Raze/DSA-CPP/tree/master/1655-distribute-repeating-integers) |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/K-Raze/DSA-CPP/tree/master/1707-maximum-xor-with-an-element-from-array) |
 | [1803-count-pairs-with-xor-in-a-range](https://github.com/K-Raze/DSA-CPP/tree/master/1803-count-pairs-with-xor-in-a-range) |
@@ -1260,4 +1264,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/K-Raze/DSA-CPP/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Sparse Table
+|  |
+| ------- |
+| [1521-find-a-value-of-a-mysterious-function-closest-to-target](https://github.com/K-Raze/DSA-CPP/tree/master/1521-find-a-value-of-a-mysterious-function-closest-to-target) |
 <!---LeetCode Topics End-->
