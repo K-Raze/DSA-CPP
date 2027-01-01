@@ -523,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/K-Raze/DSA-CPP/tree/master/0278-first-bad-version) |
 | [0327-count-of-range-sum](https://github.com/K-Raze/DSA-CPP/tree/master/0327-count-of-range-sum) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/K-Raze/DSA-CPP/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0887-super-egg-drop](https://github.com/K-Raze/DSA-CPP/tree/master/0887-super-egg-drop) |
@@ -1262,6 +1263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/K-Raze/DSA-CPP/tree/master/0278-first-bad-version) |
 | [1095-find-in-mountain-array](https://github.com/K-Raze/DSA-CPP/tree/master/1095-find-in-mountain-array) |
 ## Ternary Search
 |  |
